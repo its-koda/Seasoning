@@ -22,8 +22,7 @@ Sistema web de gestão culinária desenvolvido em PHP e MySQL para organização
 
 | 🔐 Login | 🍽️ Painel Principal & Receitas |
 | :---: | :---: |
-| <img width="1874" height="887" alt="image" src="https://github.com/user-attachments/assets/15bd317b-4d1b-4d72-8d4b-a7c0120ac790" />
-| <img width="1876" height="889" alt="image" src="https://github.com/user-attachments/assets/186a03c4-1d52-4c4a-a85f-1627e5da6d7a" /> |
+| <img width="1874" height="887" alt="image" src="https://github.com/user-attachments/assets/15bd317b-4d1b-4d72-8d4b-a7c0120ac790" /> | <img width="1876" height="889" alt="image" src="https://github.com/user-attachments/assets/186a03c4-1d52-4c4a-a85f-1627e5da6d7a" /> |
 
 | 👨‍🍳 Gestão de Chefs |
 | :---: |
