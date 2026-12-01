@@ -12,7 +12,6 @@ Sistema web de gestão culinária desenvolvido em PHP e MySQL para organização
   - [Funcionalidades](#-funcionalidades)
   - [Tecnologias](#-tecnologias)
   - [Banco de Dados](#-banco-de-dados)
-  - [Estrutura do Projeto](#-estrutura-do-projeto)
   - [Instalação](#-instalação)
   - [Requisitos](#-requisitos)
 
